@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+:root {
+  --radius: 0.75rem;
+  --background: oklch(97% 0.014 85);
+  --foreground: oklch(24% 0.01 70);
+  --card: oklch(99% 0.008 85);
+  --card-foreground: oklch(24% 0.01 70);
+  --popover: oklch(99% 0.008 85);
+  --popover-foreground: oklch(24% 0.01 70);
+  --primary: oklch(36% 0.06 150);
+  --primary-foreground: oklch(97% 0.014 85);
+  --secondary: oklch(92% 0.03 75);
+  --secondary-foreground: oklch(30% 0.04 60);
+  --muted: oklch(93% 0.018 80);
+  --muted-foreground: oklch(45% 0.02 70);
+  --accent: oklch(58% 0.11 60);
+  --accent-foreground: oklch(99% 0.008 85);
+  --destructive: oklch(55% 0.2 27);
+  --destructive-foreground: oklch(98% 0 0);
+  --border: oklch(86% 0.025 75);
+  --input: oklch(84% 0.025 75);
+  --ring: oklch(60% 0.13 45);
+  --wood: oklch(55% 0.1 60);
+  --wood-light: oklch(85% 0.06 75);
+  --cta: oklch(62% 0.15 42);
+  --cta-foreground: oklch(99% 0.008 85);
+  --forest: oklch(27% 0.045 150);
+  --forest-foreground: oklch(95% 0.02 85);
+  --gradient-hero: linear-gradient(
+    180deg,
+    oklch(20% 0.03 150 / 0.55) 0%,
+    oklch(18% 0.03 150 / 0.35) 40%,
+    oklch(16% 0.03 150 / 0.85) 100%
+  );
+}
+
+@theme inline {
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-wood: var(--wood);
+  --color-wood-light: var(--wood-light);
+  --color-cta: var(--cta);
+  --color-cta-foreground: var(--cta-foreground);
+  --color-forest: var(--forest);
+  --color-forest-foreground: var(--forest-foreground);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.eyebrow {
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.bg-hero-overlay {
+  background: var(--gradient-hero);
+}

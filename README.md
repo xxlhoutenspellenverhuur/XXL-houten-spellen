@@ -1,11 +1,23 @@
-<div align="center">
+# XXL Houten Spellen
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Website voor het huren van handgemaakte XXL houten spellen in Eindhoven (XXL Jenga, Zenuwspiraal, Houten knikkerdoolhof en Pittenzak gooien).
 
-  <h1>Built with AI Studio</h2>
+## Gratis hosten via GitHub Pages
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. Zet deze code in een nieuwe of bestaande GitHub-repository (op de `main` branch).
+2. Ga in je repository op GitHub naar **Settings → Pages**.
+3. Kies bij **Source** voor **GitHub Actions**.
+4. Elke push naar `main` bouwt en publiceert de website automatisch via `.github/workflows/deploy-pages.yml`.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Lokaal ontwikkelen
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+Statische build maken:
+
+```bash
+npm run build
+```

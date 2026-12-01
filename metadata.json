@@ -1,0 +1,6 @@
+{
+  "name": "XXL Houten Spellen",
+  "description": "Huur handgemaakte XXL houten spellen in Eindhoven: XXL Jenga, zenuwspiraal, knikkerdoolhof en pittenzak gooien. Vanaf €12,50 of alle vier voor €49/dag.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
